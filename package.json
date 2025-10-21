@@ -1,0 +1,31 @@
+{
+  "name": "digital-identity-locker",
+  "version": "1.0.0",
+  "description": "A full-stack digital identity locker with blockchain integration",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "start": "node backend/server.js",
+    "server": "nodemon backend/server.js",
+    "client": "npm start --prefix frontend",
+    "setup": "node setup.js",
+    "build": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": [
+    "blockchain",
+    "identity",
+    "ethereum",
+    "ipfs",
+    "react"
+  ],
+  "author": "Digital Identity Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "mongoose": "^8.19.1"
+  }
+}
